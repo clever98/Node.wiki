@@ -1,6 +1,10 @@
 ### 1. Create package.json file
 ### 2. Install packages
 ### 3. Uninstall packages
+```sh
+npm uninstall <package>
+```
+
 ### 4. List installed packages
 > This command will print to stdout all the versions of packages that are installed
 
